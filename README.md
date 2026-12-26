@@ -6,11 +6,11 @@
 
 ## 开始使用
 
-准备 Windows x64、[.NET 10 SDK x64](https://dotnet.microsoft.com/download/dotnet/10.0)、已安装并可运行的 SOLIDWORKS 桌面版及本机 GB 模板。使用支持本地 MCP stdio 的客户端。日常使用无需 Python、Git 或 Visual Studio。
+准备 Windows x64、[.NET 10 SDK x64](https://dotnet.microsoft.com/download/dotnet/10.0)、已安装并可运行的 SOLIDWORKS 桌面版及本机 GB 模板。使用支持本地 MCP stdio 的AI客户端。日常使用无需 Python、Git 或 Visual Studio。
 
 1. 将源码完整解压到可写的本地文件夹。检查脚本内容后，双击 **Install.bat**。安装程序查找本机接口文件并编译。多版本并存时按提示选择。
 2. 打开所选 SOLIDWORKS，关闭欢迎对话框，双击 **Check.bat**。检查连接、模板、图框和可选的 GB Toolbox。
-3. 在客户端添加本地 stdio 服务。将安装生成的 **.local/mcp.json** 中的 `command` 和 `args` 填入对应字段。客户端支持 `mcpServers` 时也可合并其中的 `solidworks` 条目。保留其他已有服务。
+3. 在AI客户端添加本地 stdio 服务。将安装生成的 **.local/mcp.json** 中的 `command` 和 `args` 填入对应字段。客户端支持 `mcpServers` 时也可合并其中的 `solidworks` 条目。保留其他已有服务。
 4. 重新加载客户端，先调用 `sw_status`。之后可尝试下面的请求。
 
 > 请用 SOLIDWORKS 创建一个轴套，外径 40 mm，内径 16 mm，长 18 mm。使用同心圆草图、直径尺寸和拉伸，保存并重开测量。再生成 GB A4 竖版工程图，标出内外径并复核尺寸关联。
