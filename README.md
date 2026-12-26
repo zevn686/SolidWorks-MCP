@@ -4,11 +4,11 @@
 
 [English](README_EN.md) · [安装与使用](docs/Guide.md) · [工具清单](docs/Tools.md) · [版本与排错](docs/Compatibility.md)
 
-## 💎 特别鸣谢赞助商 [全网最全AI代充平台](https://gzmyai.com/)
+## 💎 特别鸣谢赞助商 [归真AI代充平台](https://gzmyai.com/)
 
-### 🚀 AI 会员代充 · AI 订阅服务 · 一站式 AI 服务
+### 🚀 GPT、Gemini会员代充 · AI 订阅服务 · 一站式 AI 服务
 
-**感谢 [全网最全 AI 服务平台](https://gzmyai.com/) 对本开源项目的大力支持！**
+**感谢 [归真 AI 服务平台](https://gzmyai.com/) 对本开源项目的大力支持！**
 
 ### 🔥 [**点击访问赞助商官网，了解 AI 代充服务 →**](https://gzmyai.com/)
 
