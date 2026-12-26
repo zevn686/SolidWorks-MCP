@@ -1,0 +1,11 @@
+{
+  "name": "演示转轴",
+  "steps": [
+    {"op":"sketch","name":"Disk","support":{"kind":"Plane","name":"$front"},
+      "curves":[{"id":"rim","kind":"Circle","start":{"x":0,"y":0},"radiusMm":7.9}],
+      "relations":[{"type":"swConstraintType_COINCIDENT","entities":["rim.center","$origin"]}],
+      "dimensions":[{"name":"Diameter","kind":"Diameter","entities":["rim"],"label":{"x":18,"y":12}}]
+    },
+    {"op":"extrude","name":"Journal","sketch":"Disk","depthMm":36}
+  ]
+}

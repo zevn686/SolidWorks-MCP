@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "<absolute path to SolidWorksMcp.exe>",
+      "args": ["--workspace", "<absolute path to a local workspace>"]
+    }
+  }
+}

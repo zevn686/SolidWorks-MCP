@@ -1,0 +1,14 @@
+{
+  "name":"演示旋转副","mode":"Functional",
+  "components":[
+    {"id":"Base","path":"bushing.SLDPRT","mount":{"role":"Base"}},
+    {"id":"Rotor","path":"shaft.SLDPRT","mount":{
+      "role":"Shaft","on":"Base",
+      "axis":{
+        "parent":{"kind":"Face","feature":"Sleeve","surface":"Cylindrical","at":{"x":8,"y":0,"z":9}},
+        "child":{"kind":"Face","feature":"Journal","surface":"Cylindrical"}
+      },
+      "seat":{"parent":{"kind":"Plane","name":"$front"},"child":{"kind":"Plane","name":"$front"}}
+    }}
+  ]
+}

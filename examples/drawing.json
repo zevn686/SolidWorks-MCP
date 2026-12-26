@@ -1,0 +1,13 @@
+{
+  "name":"演示轴套图","model":"bushing.SLDPRT","paper":"A4Portrait",
+  "title":{"title":"轴套","number":"DEMO-01","revision":"A","documentType":"零件图"},
+  "steps":[
+    {"op":"view","name":"Front","orientation":"swFrontView","position":{"x":70,"y":200},"scale":2},
+    {"op":"view","name":"Side","orientation":"swLeftView","position":{"x":158,"y":200},"scale":2},
+    {"op":"view","name":"Iso","orientation":"swIsometricView","position":{"x":108,"y":105},"scale":1},
+    {"op":"dimension","view":"Front","kind":"Diameter","edges":[{"modelAt":{"x":20,"y":0,"z":18}}],
+     "position":{"x":121,"y":247},"expectedMm":40},
+    {"op":"dimension","view":"Front","kind":"Diameter","edges":[{"modelAt":{"x":8,"y":0,"z":18}}],
+     "position":{"x":108,"y":154},"expectedMm":16}
+  ]
+}

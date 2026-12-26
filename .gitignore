@@ -1,0 +1,24 @@
+# Only the public sources and documented entry points are eligible.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README_EN.md
+!/LICENSE
+!/Install.bat
+!/Check.bat
+!/Uninstall.bat
+!/src/
+!/src/SolidWorksMcp/
+!/src/SolidWorksMcp/*.cs
+!/src/SolidWorksMcp/SolidWorksMcp.csproj
+!/config/
+!/config/*.example.json
+!/docs/
+!/docs/*.md
+!/examples/
+!/examples/*.json
+!/scripts/
+!/scripts/*.ps1
+!/tests/
+!/tests/*.ps1

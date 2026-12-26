@@ -1,0 +1,21 @@
+{
+  "name": "演示轴套",
+  "properties":{"图样名称":"轴套","图样代号":"DEMO-01"},
+  "steps": [
+    {"op":"sketch","name":"Ring","support":{"kind":"Plane","name":"$front"},
+      "curves":[
+        {"id":"outer","kind":"Circle","start":{"x":0,"y":0},"radiusMm":20},
+        {"id":"inner","kind":"Circle","start":{"x":0,"y":0},"radiusMm":8}
+      ],
+      "relations":[
+        {"type":"swConstraintType_COINCIDENT","entities":["outer.center","$origin"]},
+        {"type":"swConstraintType_COINCIDENT","entities":["inner.center","$origin"]}
+      ],
+      "dimensions":[
+        {"name":"OD","kind":"Diameter","entities":["outer"],"label":{"x":30,"y":27}},
+        {"name":"ID","kind":"Diameter","entities":["inner"],"label":{"x":-20,"y":-24}}
+      ]
+    },
+    {"op":"extrude","name":"Sleeve","sketch":"Ring","depthMm":18}
+  ]
+}
