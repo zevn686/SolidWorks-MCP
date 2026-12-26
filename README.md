@@ -4,6 +4,17 @@
 
 [English](README_EN.md) · [安装与使用](docs/Guide.md) · [工具清单](docs/Tools.md) · [版本与排错](docs/Compatibility.md)
 
+## 💎 特别鸣谢赞助商 [全网最全AI代充平台](https://gzmyai.com/)
+
+### 🚀 AI 会员代充 · AI 订阅服务 · 一站式 AI 服务
+
+**感谢 [全网最全 AI 服务平台](https://gzmyai.com/) 对本开源项目的大力支持！**
+
+### 🔥 [**点击访问赞助商官网，了解 AI 代充服务 →**](https://gzmyai.com/)
+
+### 🌐 官方网站：`https://gzmyai.com/`
+
+---
 ## 开始使用
 
 准备 Windows x64、[.NET 10 SDK x64](https://dotnet.microsoft.com/download/dotnet/10.0)、已安装并可运行的 SOLIDWORKS 桌面版及本机 GB 模板。使用支持本地 MCP stdio 的AI客户端。日常使用无需 Python、Git 或 Visual Studio。
